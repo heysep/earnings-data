@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -445,7 +445,7 @@
         "date": "2027-02-25",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": -0.0435,
+        "epsConsensus": -0.096,
         "revenueText": "$10.4B"
       },
       "history": [
@@ -1054,8 +1054,8 @@
         "date": "2026-12-17",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 38.2881,
-        "revenueText": "$61.9B"
+        "epsConsensus": 38.3243,
+        "revenueText": "$62.0B"
       },
       "history": [
         {
@@ -1415,6 +1415,12 @@
           "consensus": 0.59808
         },
         {
+          "q": "2026 3Q",
+          "date": "2026-07-31",
+          "actual": 0.62,
+          "consensus": 0.44698
+        },
+        {
           "q": "2026 2Q",
           "date": "2026-04-30",
           "actual": 0.39,
@@ -1441,7 +1447,7 @@
         "date": "2027-02-03",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 1.00216,
+        "epsConsensus": 1.00119,
         "revenueText": "$15.7B"
       },
       "history": [
@@ -2344,7 +2350,7 @@
         "date": "2027-02-11",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 3.1726,
+        "epsConsensus": 3.17491,
         "revenueText": "$7.1B"
       },
       "history": [
