@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -186,7 +186,7 @@
         "date": "2027-02-24",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 2.86961,
+        "epsConsensus": 2.86706,
         "revenueText": "$130.3B"
       },
       "history": [
@@ -273,7 +273,7 @@
         "date": "2027-02-04",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 2.39473,
+        "epsConsensus": 2.39428,
         "revenueText": "$245.0B"
       },
       "history": [
@@ -313,9 +313,9 @@
       "color": "#E50914",
       "logo": "N",
       "next": {
-        "date": "2027-01-19",
+        "date": "2027-01-21",
         "session": "amc",
-        "confirmed": false,
+        "confirmed": true,
         "epsConsensus": 0.67638,
         "revenueText": "$13.4B"
       },
@@ -488,7 +488,7 @@
         "date": "2027-01-27",
         "session": "bmo",
         "confirmed": false,
-        "epsConsensus": 16447.191,
+        "epsConsensus": 16447.146,
         "revenueText": "222.7조원"
       },
       "history": [
@@ -531,8 +531,8 @@
         "date": "2027-01-27",
         "session": "bmo",
         "confirmed": false,
-        "epsConsensus": 119034.58,
-        "revenueText": "130.2조원"
+        "epsConsensus": 118053.94,
+        "revenueText": "129.9조원"
       },
       "history": [
         {
@@ -1054,8 +1054,8 @@
         "date": "2026-12-17",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 38.3243,
-        "revenueText": "$62.0B"
+        "epsConsensus": 38.44403,
+        "revenueText": "$62.2B"
       },
       "history": [
         {
@@ -1097,7 +1097,7 @@
         "date": "2027-01-26",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 2.62037,
+        "epsConsensus": 2.62078,
         "revenueText": "$6.1B"
       },
       "history": [
@@ -1140,10 +1140,16 @@
         "date": "2026-12-14",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 1.88956,
-        "revenueText": "$21.3B"
+        "epsConsensus": 2.02122,
+        "revenueText": "$23.4B"
       },
       "history": [
+        {
+          "q": "2026 4Q",
+          "date": "2026-11-30",
+          "actual": 2.04,
+          "consensus": 1.88956
+        },
         {
           "q": "2026 3Q",
           "date": "2026-08-31",
@@ -1161,12 +1167,6 @@
           "date": "2026-02-28",
           "actual": 1.79,
           "consensus": 1.69362
-        },
-        {
-          "q": "2025 4Q",
-          "date": "2025-11-30",
-          "actual": 2.26,
-          "consensus": 1.6372
         }
       ]
     },
@@ -1183,7 +1183,7 @@
         "date": "2027-02-24",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 3.42888,
+        "epsConsensus": 3.42843,
         "revenueText": "$12.2B"
       },
       "history": [
@@ -1275,7 +1275,7 @@
         "date": "2027-01-27",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 4.62972,
+        "epsConsensus": 4.6238,
         "revenueText": "$20.4B"
       },
       "history": [
@@ -1619,7 +1619,7 @@
         "date": "2027-02-11",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": -0.09255,
+        "epsConsensus": -0.10767,
         "revenueText": "$1.3B"
       },
       "history": [
@@ -2049,7 +2049,7 @@
         "date": "2027-01-28",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 5.11144,
+        "epsConsensus": 5.10935,
         "revenueText": "$9.9B"
       },
       "history": [
@@ -2178,7 +2178,7 @@
         "date": "2027-02-18",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 0.77534,
+        "epsConsensus": 0.77686,
         "revenueText": "$200.3B"
       },
       "history": [
@@ -2523,7 +2523,7 @@
         "session": "amc",
         "confirmed": true,
         "epsConsensus": 1.81167,
-        "revenueText": "$22.9B"
+        "revenueText": "$22.8B"
       },
       "history": [
         {
@@ -2565,7 +2565,7 @@
         "date": "2027-01-26",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 2.52426,
+        "epsConsensus": 2.46801,
         "revenueText": "$26.4B"
       },
       "history": [
@@ -2608,7 +2608,7 @@
         "date": "2027-02-02",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.68172,
+        "epsConsensus": 0.68228,
         "revenueText": "$17.2B"
       },
       "history": [
@@ -2651,7 +2651,7 @@
         "date": "2027-02-02",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 1.7452,
+        "epsConsensus": 1.74468,
         "revenueText": "$16.3B"
       },
       "history": [
@@ -2694,7 +2694,7 @@
         "date": "2027-02-03",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 11.27061,
+        "epsConsensus": 11.27482,
         "revenueText": "$24.8B"
       },
       "history": [
@@ -2780,7 +2780,7 @@
         "date": "2027-01-12",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 2.27046,
+        "epsConsensus": 2.26959,
         "revenueText": "$112.4B"
       },
       "history": [
@@ -2823,7 +2823,7 @@
         "date": "2027-01-29",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 4.06916,
+        "epsConsensus": 4.05087,
         "revenueText": "$123.4B"
       },
       "history": [
@@ -3210,7 +3210,7 @@
         "date": "2027-01-28",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 1.15257,
+        "epsConsensus": 1.15279,
         "revenueText": "$37.1B"
       },
       "history": [
@@ -3253,7 +3253,7 @@
         "date": "2026-12-17",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 0.37418,
+        "epsConsensus": 0.37319,
         "revenueText": "$11.1B"
       },
       "history": [
@@ -3296,7 +3296,7 @@
         "date": "2027-03-16",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 3.31975,
+        "epsConsensus": 3.32027,
         "revenueText": "$3.1B"
       },
       "history": [
@@ -3818,7 +3818,7 @@
         "date": "2027-01-29",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.19662,
+        "epsConsensus": 0.19701,
         "revenueText": "$1.4B"
       },
       "history": [
@@ -3990,8 +3990,8 @@
         "date": "2027-01-13",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 1.43353,
-        "revenueText": "$19.5B"
+        "epsConsensus": 1.42932,
+        "revenueText": "$19.6B"
       },
       "history": [
         {
@@ -4076,7 +4076,7 @@
         "date": "2027-02-09",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 3.98821,
+        "epsConsensus": 3.98106,
         "revenueText": "$3.6B"
       },
       "history": [
@@ -4734,7 +4734,7 @@
         "date": "2027-01-27",
         "session": "bmo",
         "confirmed": false,
-        "epsConsensus": 12633.884,
+        "epsConsensus": 12634.001,
         "revenueText": "16.6조원"
       },
       "history": [
