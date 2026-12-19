@@ -57,7 +57,7 @@
         "date": "2027-01-27",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 4.85298,
+        "epsConsensus": 4.85089,
         "revenueText": "$96.7B"
       },
       "history": [
@@ -229,7 +229,7 @@
         "date": "2027-01-27",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.50687,
+        "epsConsensus": 0.50146,
         "revenueText": "$29.1B"
       },
       "history": [
@@ -1054,8 +1054,8 @@
         "date": "2027-03-24",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 43.50159,
-        "revenueText": "$68.1B"
+        "epsConsensus": 43.59166,
+        "revenueText": "$68.5B"
       },
       "history": [
         {
@@ -1878,7 +1878,7 @@
         "session": "amc",
         "confirmed": true,
         "epsConsensus": 2.25625,
-        "revenueText": "$22.8B"
+        "revenueText": "$22.7B"
       },
       "history": [
         {
@@ -1920,8 +1920,8 @@
         "date": "2027-01-14",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 1.8587,
-        "revenueText": "$22.4B"
+        "epsConsensus": 1.85759,
+        "revenueText": "$22.3B"
       },
       "history": [
         {
@@ -2006,7 +2006,7 @@
         "date": "2027-01-26",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 3.62574,
+        "epsConsensus": 3.62717,
         "revenueText": "$12.2B"
       },
       "history": [
@@ -2651,7 +2651,7 @@
         "date": "2027-02-02",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 1.74468,
+        "epsConsensus": 1.74541,
         "revenueText": "$16.3B"
       },
       "history": [
@@ -2866,7 +2866,7 @@
         "date": "2027-01-29",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 5.50148,
+        "epsConsensus": 5.50158,
         "revenueText": "$65.5B"
       },
       "history": [
@@ -3603,7 +3603,7 @@
         "date": "2027-02-16",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 1.02802,
+        "epsConsensus": 1.02785,
         "revenueText": "$3.5B"
       },
       "history": [
@@ -3646,7 +3646,7 @@
         "date": "2027-03-02",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.36071,
+        "epsConsensus": 0.36069,
         "revenueText": "$1.6B"
       },
       "history": [
@@ -3689,7 +3689,7 @@
         "date": "2027-02-09",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.48732,
+        "epsConsensus": 0.48743,
         "revenueText": "$873M"
       },
       "history": [
