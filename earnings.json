@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -1662,7 +1662,7 @@
         "date": "2027-02-10",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.56763,
+        "epsConsensus": 0.56175,
         "revenueText": "$1.5B"
       },
       "history": [
@@ -1748,7 +1748,7 @@
         "date": "2027-01-15",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 1.08365,
+        "epsConsensus": 1.07827,
         "revenueText": "$30.1B"
       },
       "history": [
@@ -2350,7 +2350,7 @@
         "date": "2027-02-11",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 3.17991,
+        "epsConsensus": 3.17848,
         "revenueText": "$7.1B"
       },
       "history": [
@@ -2608,7 +2608,7 @@
         "date": "2027-02-02",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 0.66677,
+        "epsConsensus": 0.66788,
         "revenueText": "$17.3B"
       },
       "history": [
@@ -2780,7 +2780,7 @@
         "date": "2027-01-12",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 2.3931,
+        "epsConsensus": 2.39308,
         "revenueText": "$112.9B"
       },
       "history": [
@@ -3253,7 +3253,7 @@
         "date": "2027-03-30",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.23732,
+        "epsConsensus": 0.23695,
         "revenueText": "$10.1B"
       },
       "history": [
@@ -4698,7 +4698,7 @@
         "session": "bmo",
         "confirmed": false,
         "epsConsensus": 2334.515,
-        "revenueText": "2.2조원"
+        "revenueText": "2.3조원"
       },
       "history": [
         {
