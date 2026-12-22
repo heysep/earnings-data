@@ -1833,7 +1833,7 @@
       "next": {
         "date": "2027-01-14",
         "session": "amc",
-        "confirmed": false,
+        "confirmed": true,
         "epsConsensus": 2.84461,
         "revenueText": "$20.1B"
       },
