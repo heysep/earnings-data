@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -358,7 +358,7 @@
       "next": {
         "date": "2027-01-14",
         "session": "bmo",
-        "confirmed": false,
+        "confirmed": true,
         "epsConsensus": 5.1641,
         "revenueText": "$1711.9B"
       },
