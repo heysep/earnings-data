@@ -192,8 +192,21 @@ const UA = {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-/** Yahoo crumb 세션 (쿠키 + crumb) */
+/** Yahoo 가 가끔 crumb 을 거절한다. 간격을 늘려 다시 받고, 네 번 다 실패하면 던진다. */
 async function getSession() {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await openSession();
+    } catch (e) {
+      if (attempt >= 4) throw e;
+      console.warn(`${e.message} — 재시도 ${attempt}/3`);
+      await sleep(5000 * attempt);
+    }
+  }
+}
+
+/** Yahoo crumb 세션 (쿠키 + crumb) */
+async function openSession() {
   const r1 = await fetch('https://fc.yahoo.com/', { headers: UA, redirect: 'manual' });
   const setCookie = r1.headers.get('set-cookie') ?? '';
   const cookie = setCookie.split(';')[0];
