@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -488,8 +488,8 @@
         "date": "2027-01-27",
         "session": "bmo",
         "confirmed": false,
-        "epsConsensus": 16346.678,
-        "revenueText": "221.8조원"
+        "epsConsensus": 16495.332,
+        "revenueText": "221.7조원"
       },
       "history": [
         {
@@ -532,7 +532,7 @@
         "session": "bmo",
         "confirmed": false,
         "epsConsensus": 118226.82,
-        "revenueText": "130.0조원"
+        "revenueText": "129.8조원"
       },
       "history": [
         {
