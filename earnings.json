@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -359,8 +359,8 @@
         "date": "2027-01-14",
         "session": "bmo",
         "confirmed": true,
-        "epsConsensus": 5.1641,
-        "revenueText": "$1711.9B"
+        "epsConsensus": 5.16754,
+        "revenueText": "$1710.4B"
       },
       "history": [
         {
@@ -968,7 +968,7 @@
         "date": "2027-01-28",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.24892,
+        "epsConsensus": 0.24889,
         "revenueText": "$15.6B"
       },
       "history": [
@@ -1662,7 +1662,7 @@
         "date": "2027-02-10",
         "session": "amc",
         "confirmed": false,
-        "epsConsensus": 0.55825,
+        "epsConsensus": 0.55548,
         "revenueText": "$1.5B"
       },
       "history": [
