@@ -489,7 +489,7 @@
         "session": "bmo",
         "confirmed": false,
         "epsConsensus": 16266.456,
-        "revenueText": "221.3조원"
+        "revenueText": "221.5조원"
       },
       "history": [
         {
@@ -1748,7 +1748,7 @@
         "date": "2027-01-15",
         "session": "amc",
         "confirmed": true,
-        "epsConsensus": 1.07827,
+        "epsConsensus": 1.08011,
         "revenueText": "$30.1B"
       },
       "history": [
@@ -5226,7 +5226,7 @@
         "session": "bmo",
         "confirmed": false,
         "epsConsensus": 196.90211,
-        "revenueText": "3,011억원"
+        "revenueText": "3,029억원"
       },
       "history": [
         {
